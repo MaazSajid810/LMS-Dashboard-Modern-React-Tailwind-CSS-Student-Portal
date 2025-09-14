@@ -1,0 +1,74 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* You can add your custom styles below, like the .btn-hero you might have */
+/* Hero section background gradient */
+.bg-hero {
+  background: linear-gradient(135deg, rgba(11,116,255,0.12), rgba(14,165,164,0.06));
+}
+
+/* Glassmorphism card effect */
+.card-glass {
+  background: rgba(255,255,255,0.6);
+  backdrop-filter: blur(6px);
+}
+
+/* 3D Logo Cube Styles */
+.logo-cube {
+  width: 64px;
+  height: 64px;
+  position: relative;
+  transform-style: preserve-3d;
+  transform: translateZ(-32px);
+  animation: spinSlow 8s linear infinite;
+}
+.logo-face {
+  position: absolute;
+  width: 64px;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  color: #fff;
+  font-size: 14px;
+  border-radius: 6px;
+}
+.logo-face.front {
+  background: linear-gradient(135deg, #0b74ff, #0ea5a4);
+  transform: translateZ(32px);
+}
+.logo-face.back {
+  background: linear-gradient(135deg, #0ea5a4, #0b74ff);
+  transform: rotateY(180deg) translateZ(32px);
+}
+.logo-face.left {
+  background: linear-gradient(135deg, #0891b2, #0369a1);
+  transform: rotateY(-90deg) translateZ(32px);
+}
+.logo-face.right {
+  background: linear-gradient(135deg, #0369a1, #0891b2);
+  transform: rotateY(90deg) translateZ(32px);
+}
+.logo-face.top {
+  background: linear-gradient(135deg, #06b6d4, #0ea5a4);
+  transform: rotateX(90deg) translateZ(32px);
+}
+.logo-face.bottom {
+  background: linear-gradient(135deg, #0891b2, #075985);
+  transform: rotateX(-90deg) translateZ(32px);
+}
+
+/* Button utility for hero section */
+.btn-hero {
+  @apply px-4 py-2 rounded-md text-white font-medium shadow-md;
+}
+
+/* Login page hero banner background */
+.hero-banner {
+  background:
+    radial-gradient(1200px 400px at 10% 20%, rgba(11,116,255,0.09), transparent 10%),
+    radial-gradient(900px 300px at 90% 80%, rgba(14,165,164,0.06), transparent 10%),
+    linear-gradient(180deg, rgba(11,116,255,0.03), #fff);
+}
